@@ -1,0 +1,129 @@
+body{
+margin:0;
+background:#0e0e0e;
+font-family:Montserrat, sans-serif;
+display:flex;
+justify-content:center;
+align-items:center;
+min-height:100vh;
+}
+
+
+/* GALLERY GRID */
+
+.gallery{
+width:90%;
+max-width:900px;
+
+display:grid;
+grid-template-columns:repeat(auto-fit, minmax(180px,1fr));
+gap:24px;
+}
+
+
+/* IMAGES */
+
+.gallery-img{
+width:100%;
+aspect-ratio:2/3;
+object-fit:cover;
+
+border-radius:12px;
+cursor:pointer;
+
+transition:transform .35s ease, box-shadow .35s ease;
+}
+
+/* HOVER EFFECT */
+
+.gallery-img:hover{
+transform:scale(1.07);
+box-shadow:0 15px 35px rgba(0,0,0,.6);
+}
+
+
+/* LETTER OVERLAY */
+
+#letterOverlay{
+position:fixed;
+inset:0;
+display:flex;
+justify-content:center;
+align-items:center;
+
+background:rgba(0,0,0,.65);
+
+opacity:0;
+pointer-events:none;
+
+transition:opacity .4s ease;
+}
+
+#letterOverlay.show{
+opacity:1;
+pointer-events:auto;
+}
+
+
+/* LETTER WINDOW */
+
+.letterBox{
+background:white;
+
+width:85%;
+max-width:520px;
+
+height:60vh;
+
+border-radius:12px;
+padding:30px;
+
+overflow-y:auto;
+
+position:relative;
+animation:fadeIn .4s ease;
+}
+
+
+/* CLOSE BUTTON */
+
+#closeBtn{
+position:absolute;
+top:10px;
+right:12px;
+
+font-size:24px;
+border:none;
+background:none;
+cursor:pointer;
+}
+
+
+/* FADE ANIMATION */
+
+@keyframes fadeIn{
+from{
+opacity:0;
+transform:translateY(15px);
+}
+
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+
+/* MOBILE */
+
+@media(max-width:600px){
+
+.gallery{
+grid-template-columns:repeat(2,1fr);
+}
+
+.letterBox{
+height:65vh;
+}
+
+}
