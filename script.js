@@ -28,7 +28,8 @@ const letters = [
 </p>`,
 
 `<h2>Last Time I Made You Smile</h2>
-<p>Our first monthsary. I believe this was roughly the time when I kept spiraling. I was nervous because the flowers didn't look as I expected. To my relief, we had a great conversation. I loved seeing you smile and laugh as we played Jenga –  I had always wanted to sustain it every time we met. I was so happy to see you again. 
+<p>Our first monthsary. I believe this was roughly the time when I kept spiraling. I was nervous because the flowers didn't look as I expected. To my relief, we had a great conversation. I loved seeing you smile and laugh as we played Jenga –  I had always wanted to sustain it every time we met. I was so happy to see you again.
+<br><br>I'm very terrible at showing it, but I appreciate you. I'm thankful every day that I get to be by your side. I long to be the person who always makes you smile.
 </p>`,
 
 `<h2>My Inadequacy</h2>
